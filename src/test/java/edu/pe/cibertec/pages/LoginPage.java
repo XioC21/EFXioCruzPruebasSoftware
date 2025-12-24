@@ -62,5 +62,7 @@ public class LoginPage {
     }
 
 
-
+    public boolean isErrorMessageVisible() {
+        return false;
+    }
 }

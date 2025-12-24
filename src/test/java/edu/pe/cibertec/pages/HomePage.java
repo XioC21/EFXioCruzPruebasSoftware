@@ -23,6 +23,10 @@ public class HomePage {
         PageFactory.initElements(new AppiumFieldDecorator(this.driver), this);
     }
 
+    public static boolean isHomeVisible() {
+        return false;
+    }
+
     public boolean isHomePageDisplayed(){
         try{
             WebElement titulo = wait.until(
